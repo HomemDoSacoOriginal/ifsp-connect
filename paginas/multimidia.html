@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Multimídia - IFSP Connect</title>
+    <link rel="icon" type="image/png" href="../imagens/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/estilo.css">
+    <script>
+        (function() {
+            const salvo = localStorage.getItem('ifsp_connect_tema');
+            if (salvo === 'dark' || salvo === 'light') {
+                document.documentElement.setAttribute('data-theme', salvo);
+            } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
+    <script src="../js/app.js" defer></script>
+</head>
+<body>
+    <div class="pagina-grid">
+        <header id="inicio">
+            <img src="../imagens/logo.png" alt="Logotipo oficial do IFSP Campus Guarulhos">
+            <h1>IFSP Connect</h1>
+            <h2>Área de Conteúdo Multimídia</h2>
+            <p><strong>Aluno:</strong> Giovani Santana Dias | <strong>Curso:</strong> Bacharelado em Engenharia de Computação</p>
+        </header>
+
+        <nav class="menu-lateral" aria-label="Navegação principal">
+            <div class="menu-lateral-topo">
+                <h2>Navegação</h2>
+            </div>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="professores.html">Professores</a></li>
+                <li><a href="projeto.html">Projeto Integrador</a></li>
+                <li><a href="multimidia.html" class="ativo" aria-current="page">Multimídia</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <nav class="trilha-navegacao" aria-label="Localização na página">
+                <a href="../index.html">Início</a>
+                <span class="separador">&rsaquo;</span>
+                <span class="atual">Multimídia</span>
+            </nav>
+
+            <section class="card">
+                <h2>Demonstração do Projeto Integrador (Circuito e Minigame)</h2>
+                <p class="texto-centralizado">Assista ao funcionamento prático da maquete com LEDs e sensor LDR integrado ao painel web e ao minigame:</p>
+                <video controls playsinline preload="metadata" class="video-vertical">
+                    <source src="../video/projeto-integrador.mp4" type="video/mp4">
+                    Seu navegador não suporta a reprodução de vídeo.
+                </video>
+            </section>
+
+            <section class="card">
+                <h2>Vídeo Institucional</h2>
+                <p class="texto-centralizado">Assista à apresentação das instalações, laboratórios e projetos desenvolvidos em nossa instituição:</p>
+                <video controls playsinline preload="metadata">
+                    <source src="../video/institucional.mp4" type="video/mp4">
+                    Seu navegador não suporta a reprodução de vídeo.
+                </video>
+            </section>
+
+            <section class="card">
+                <h2>Podcast do IFSP Connect</h2>
+                <p class="texto-centralizado">Ouça nosso episódio sobre tecnologia, inovação acadêmica e desenvolvimento de carreiras no IFSP:</p>
+                <audio controls>
+                    <source src="../audio/podcast.wav" type="audio/wav">
+                    Seu navegador não suporta a reprodução de áudio.
+                </audio>
+            </section>
+        </main>
+
+        <aside class="barra-avisos">
+            <h2>Avisos Acadêmicos</h2>
+            <ul>
+                <li>Inscrições abertas para eventos, palestras e oficinas da Semana de Tecnologia.</li>
+                <li>Confira o calendário acadêmico atualizado diretamente no portal do aluno (SUAP).</li>
+                <li>Novos horários de monitoria e atendimento disponíveis para os laboratórios de informática e eletrônica.</li>
+            </ul>
+        </aside>
+
+        <footer>
+            <p>IFSP Connect — Desenvolvido por Giovani Santana Dias</p>
+            <p><a href="#inicio" class="link-topo">Voltar ao início da página</a></p>
+        </footer>
+    </div>
+    <a href="#inicio" class="btn-topo" title="Voltar ao topo" aria-label="Voltar ao topo">&#9650;</a>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Contato - IFSP Connect</title>
+    <link rel="icon" type="image/png" href="../imagens/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/estilo.css">
+    <script>
+        (function() {
+            const salvo = localStorage.getItem('ifsp_connect_tema');
+            if (salvo === 'dark' || salvo === 'light') {
+                document.documentElement.setAttribute('data-theme', salvo);
+            } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
+    <script src="../js/app.js" defer></script>
+</head>
+<body>
+    <div class="pagina-grid">
+        <header id="inicio">
+            <img src="../imagens/logo.png" alt="Logotipo oficial do IFSP Campus Guarulhos">
+            <h1>IFSP Connect</h1>
+            <h2>Canal de Atendimento</h2>
+            <p><strong>Aluno:</strong> Giovani Santana Dias | <strong>Curso:</strong> Bacharelado em Engenharia de Computação</p>
+        </header>
+
+        <nav class="menu-lateral" aria-label="Navegação principal">
+            <div class="menu-lateral-topo">
+                <h2>Navegação</h2>
+            </div>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="professores.html">Professores</a></li>
+                <li><a href="projeto.html">Projeto Integrador</a></li>
+                <li><a href="multimidia.html">Multimídia</a></li>
+                <li><a href="contato.html" class="ativo" aria-current="page">Contato</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <nav class="trilha-navegacao" aria-label="Localização na página">
+                <a href="../index.html">Início</a>
+                <span class="separador">&rsaquo;</span>
+                <span class="atual">Contato</span>
+            </nav>
+
+            <section class="card">
+                <h2>Fale Conosco</h2>
+                <p>Tem dúvidas, sugestões ou gostaria de colaborar com o projeto <strong>IFSP Connect</strong>? Entre em contato diretamente pelos canais institucionais abaixo:</p>
+
+                <div class="container-cartoes">
+                    <div class="noticia-card">
+                        <span class="badge-tag">Canal Oficial</span>
+                        <h3>Contato Institucional</h3>
+                        <span class="data-noticia">IFSP Campus Guarulhos — Bacharelado em Engenharia de Computação</span>
+                        <p><strong>Estudante:</strong> Giovani Santana Dias</p>
+                        <p><strong>E-mail institucional:</strong> <a href="mailto:giovani.dias@aluno.ifsp.edu.br">giovani.dias@aluno.ifsp.edu.br</a></p>
+                    </div>
+                    <div class="noticia-card">
+                        <span class="badge-tag">Atendimento</span>
+                        <h3>Secretaria e Coordenação</h3>
+                        <span class="data-noticia">Atendimento Presencial e SUAP</span>
+                        <p><strong>Localização:</strong> Av. Salgado Filho, 3501 — Centro, Guarulhos - SP</p>
+                        <p><strong>Portal Oficial:</strong> <a href="https://gru.ifsp.edu.br/" target="_blank" rel="noopener noreferrer">gru.ifsp.edu.br</a></p>
+                    </div>
+                </div>
+
+                <div class="acoes-form" style="justify-content: center;">
+                    <a href="mailto:giovani.dias@aluno.ifsp.edu.br" class="botao-link">Enviar E-mail Institucional</a>
+                    <button type="button" id="btnCopiarEmail" class="botao-link" data-email="giovani.dias@aluno.ifsp.edu.br" style="background: var(--bg-subtle); color: var(--text-main); border-color: var(--border-subtle);">Copiar E-mail</button>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Envie uma Mensagem Rápida</h2>
+                <form id="formContato" action="#" method="POST">
+                    <div class="campo-form">
+                        <label for="nome">Seu Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+                    <div class="campo-form">
+                        <label for="emailContato">Seu E-mail:</label>
+                        <input type="email" id="emailContato" name="emailContato" placeholder="seu.email@aluno.ifsp.edu.br" required>
+                    </div>
+                    <div class="campo-form">
+                        <label for="mensagem">Mensagem ou Sugestão:</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua dúvida ou sugestão para o portal IFSP Connect..." required></textarea>
+                    </div>
+                    <div class="acoes-form">
+                        <button type="submit">Enviar Mensagem</button>
+                        <button type="reset">Limpar</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <aside class="barra-avisos">
+            <h2>Avisos Acadêmicos</h2>
+            <ul>
+                <li>Inscrições abertas para eventos, palestras e oficinas da Semana de Tecnologia.</li>
+                <li>Confira o calendário acadêmico atualizado diretamente no portal do aluno (SUAP).</li>
+                <li>Novos horários de monitoria e atendimento disponíveis para os laboratórios de informática e eletrônica.</li>
+            </ul>
+        </aside>
+
+        <footer>
+            <p>IFSP Connect — Desenvolvido por Giovani Santana Dias</p>
+            <p><a href="#inicio" class="link-topo">Voltar ao início da página</a></p>
+        </footer>
+    </div>
+    <a href="#inicio" class="btn-topo" title="Voltar ao topo" aria-label="Voltar ao topo">&#9650;</a>
+</body>
+</html>
